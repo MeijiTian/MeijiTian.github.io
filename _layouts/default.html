@@ -23,6 +23,16 @@
     <!-- Footer -->
     {%- include footer.html %}
 
+    <!-- Unified Lightbox Modal -->
+    <div id="site-lightbox" class="site-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+      <button type="button" class="site-lightbox-close" aria-label="Close">&times;</button>
+      <div class="site-lightbox-body">
+        <img id="site-lightbox-img" class="site-lightbox-media" alt="" style="display:none;">
+        <video id="site-lightbox-video" class="site-lightbox-media" controls autoplay loop muted playsinline style="display:none;"></video>
+        <div id="site-lightbox-caption" class="site-lightbox-caption"></div>
+      </div>
+    </div>
+
     <!-- JavaScripts -->
     {% include scripts/jquery.html %}
     {% include scripts/bootstrap.html %}

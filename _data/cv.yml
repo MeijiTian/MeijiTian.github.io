@@ -1,119 +1,69 @@
-# - title: General Information
-#   type: map
-#   contents:
-#     - name: Full Name
-#       value: Xuanyu Tian
-#     - name: Date of Birth
-#       value: Aug. 1999
-#     - name: Languages
-#       value: English, Mandarin
-
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D. Candidate
+    - title: Ph.D. in Computer Science
       institution: ShanghaiTech University, Shanghai, China
-      year: 2021
+      year: 2021 - 2026
       description:
-        - Computer Science and Technology 
-        - Advisor <a href = "https://scholar.google.com/citations?user=gIE0JTAAAAAJ&hl">Yuyao Zhang</a>
-    - title:  Bachelor
-      institution: Wuhan Univeristy of Technology, Wuhan, Hubei, China
-      description:
-        - Computer Science and Technology
-      year: 2017
+        - Advisor <a href="https://scholar.google.com/citations?user=gIE0JTAAAAAJ&hl">Prof. Yuyao Zhang</a> (SMILE Lab)
+    - title: B.E. in Computer Science and Technology
+      institution: Wuhan University of Technology, Wuhan, China
+      year: 2017 - 2021
 
-- title: Projects
+- title: Experience
   type: time_table
   contents:
-    # - title: Professor of Theoretical Physics
-    #   institution: Institute for Advanced Study, Princeton University
-    #   year: 1933 - 1955
-    #   description:
-    #     - Description 1.
-    #     - Description 2.
-    #     - title: Description 3.
-    #       contents:
-    #         - Sub-description 1.
-    #         - Sub-description 2.
-    - title: Dynamic MRI reconstruction via unsupervised learning
-      year: Mar 2024 - Now
+    - title: Research Intern
+      institution: AI Healthcare Lab, Ant Group, Hangzhou, China
+      year: May 2026 - Now
       description:
-        - Free-breathing cardiac MRI reconstruction
-        - Non-Cartesian sampling pattern reconstruction
+        - Host <a href="https://www.cs.jhu.edu/~lelu/">Dr. Le Lu</a>
+        - Foundation Models for Cardiac MRI (CMR)
 
-    
-    - title: MRI motion correction. 
-      year: Sep 2024 - Now
-      description:
-        - Rigid motion correction of head scans
-        - Non-rigid respiratory motion correction of abdominal scans
+- title: Honors & Awards
+  type: time_table
+  contents:
+    - title: China National Scholarship
+      institution: Ministry of Education
+      year: 2025
+    - title: Outstanding Student (Top 5%)
+      institution: ShanghaiTech University
+      year: 2023, 2024
 
-    - title: Self-supervised Image Denoising. 
-      year: Jan 2022 - Sep 2024
+- title: Selected Research
+  type: time_table
+  contents:
+    - title: Foundation Models for Cardiac MRI (CMR)
+      year: May 2026 - Now
       description:
-        - Zero-shot denoiser for ultra-low SNR electron microscopy images.
-        - BOLD fMRI denoising; fluorescence microscopy image denoising.
+        - Unified multi-sequence representation learning and downstream clinical cardiac analysis at Ant Group AI Healthcare Lab.
+    - title: Dynamic MRI Reconstruction & Motion Correction
+      year: 2024 - 2026
+      description:
+        - Unsupervised INR and physics-guided diffusion frameworks (ICLR 2025 Spotlight, AAAI 2026, MedIA 2025) for free-breathing cardiac MRI and motion-free 2D/3D MRI.
+    - title: Inverse Problems & Self-Supervised Image Restoration
+      year: 2021 - 2026
+      description:
+        - Disentangled INR, Plug-and-Play diffusion, and zero-shot denoising frameworks (ICLR 2027, ICML 2026, AAAI 2025, IEEE TCI 2024, MICCAI 2022) for sparse-view CT, low-field MRI, and ultra-low SNR microscopy.
 
 - title: Teaching
   type: time_table
-  contents:      
+  contents:
     - title: Teaching Assistant
-      institution: >
-        CS270B: Advanced Deep Image Processing, ShanghaiTech University
+      institution: CS270B - Advanced Digital Image Processing, ShanghaiTech University
       year: Spring 2023
-      
 
 - title: Academic Service
   type: map
   contents:
-      - name: Journal Reviewer
-        value: IEEE TPAMI, IEEE TNNLS, Scientific Reports
-      - name: Conference Reviewer
-        value: CVPR, AAAI, MICCAI, IEEE ISBI
+    - name: Journal Reviewer
+      value: IEEE TPAMI, IEEE TNNLS, Expert Systems with Applications (ESWA)
+    - name: Conference Reviewer
+      value: ICML, CVPR, ECCV, AAAI, MICCAI, IEEE ISBI
 
-
-# - title: Experience
-#   type: time_table
-#   contents:
-#     # - title: Professor of Theoretical Physics
-#     #   institution: Institute for Advanced Study, Princeton University
-#     #   year: 1933 - 1955
-#     #   description:
-#     #     - Description 1.
-#     #     - Description 2.
-#     #     - title: Description 3.
-#     #       contents:
-#     #         - Sub-description 1.
-#     #         - Sub-description 2.
-#     - title: Research Intern
-#       institution: NSB BLCTO Technology Vision&Architecture, Bell Labs
-#       year: 2020-2021
-#       description:
-#         - Proposed a behavior recognition method based on meta-learning using WiFi channel state information(CSI).
-#         - Adapted to new environments rapidly, as demonstrated by its superior performance on two public datasets and real-world data compared to traditional supervised learning methods.
-
-
-# - title: Open Source Projects
-#   type: time_table
-#   contents:
-#     - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-#       year: 2015-now
-#       description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-# - title: Academic Interests
-#   type: nested_list
-#   contents:
-#     - title: Topic 1.
-#       items: 
-#         - Description 1.
-#         - Description 2.
-#     - title: Topic 2.
-#       items:
-#         - Description 1.
-#         - Description 2.
-
-- title: Other Interests
+- title: Skills & Interests
   type: list
   contents:
+    - <b>Technical:</b> Python, MATLAB, LaTeX
+    - <b>Languages:</b> Mandarin (Native), English (Fluent)
     - <b>Hobbies:</b> Football, Running

@@ -4,4 +4,4 @@ date: 2024-12-10 07:00:00-0400
 inline: true
 ---
 
-One paper about unsupervised sparse-view CT reconstruction was accepted by the 39th Annual AAAI Conference on Artificial Intelligence **AAAI 2025** :tada:
+Our paper [Spener](https://arxiv.org/abs/2502.05445) on unsupervised sparse-view CT reconstruction via self-prior neural representation was accepted by **AAAI 2025** :tada:

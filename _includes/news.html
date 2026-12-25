@@ -1,31 +1,47 @@
-          
 <div class="news">
   <h2>News</h2>
-  {% if site.news != blank -%} 
-  {%- assign news_size = site.news | size -%}
-  <div class="table-responsive" {% if site.news_scrollable and news_size > 3 %}style="max-height: 275px"{% endif %}>
-    <table class="table table-sm table-borderless">
-    {%- assign news = site.news | reverse -%}
-    {% if site.news_limit %}
-    {% assign news_limit = site.news_limit %}
-    {% else %}
-    {% assign news_limit = news_size %}
-    {% endif %}
-    {% for item in news limit: news_limit %} 
-      <tr>
-        <th scope="row" width="20%"><b>{{ item.date | date: "%b %-d, %Y" }}</b></th>
-        <td width="75%">
-          {% if item.inline -%} 
-            {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
-          {%- else -%} 
+  {% if site.news != blank -%}
+  {%- assign news_sorted = site.news | sort: "date" | reverse -%}
+  {%- assign news_size = news_sorted | size -%}
+  {%- assign recent_count = 6 -%}
+  {%- if site.news_limit -%}
+    {%- assign recent_count = site.news_limit -%}
+  {%- endif -%}
+  <ul class="news-list">
+    {% for item in news_sorted limit: recent_count %}
+      <li>
+        <span class="news-date">{{ item.date | date: "%b %d, %Y" }}</span>
+        <span class="news-body">
+          {% if item.inline -%}
+            {{ item.content | remove: '<p>' | remove: '</p>' | strip | emojify }}
+          {%- else -%}
             <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
-          {%- endif %} 
-        </td>
-      </tr>
-    {%- endfor %} 
-    </table>
-  </div>
-{%- else -%} 
+          {%- endif %}
+        </span>
+      </li>
+    {%- endfor %}
+  </ul>
+  {%- if news_size > recent_count -%}
+    {%- assign archived_count = news_size | minus: recent_count -%}
+    <details class="news-archive">
+      <summary>Earlier news <span class="news-archive-count">({{ archived_count }})</span></summary>
+      <ul class="news-list">
+        {% for item in news_sorted offset: recent_count %}
+          <li>
+            <span class="news-date">{{ item.date | date: "%b %d, %Y" }}</span>
+            <span class="news-body">
+              {% if item.inline -%}
+                {{ item.content | remove: '<p>' | remove: '</p>' | strip | emojify }}
+              {%- else -%}
+                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {%- endif %}
+            </span>
+          </li>
+        {%- endfor %}
+      </ul>
+    </details>
+  {%- endif %}
+{%- else -%}
   <p>No news so far...</p>
-{%- endif %} 
+{%- endif %}
 </div>

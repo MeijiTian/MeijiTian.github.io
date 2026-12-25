@@ -3,6 +3,17 @@
  * To adjust anything, simply edit the variables below and rebuild the theme.
  ******************************************************************************/
 
+// Refined Forest Green Palette
+$forest-primary:       #1e6b52 !default;
+$forest-primary-hover: #14503c !default;
+$forest-dark-primary:  #52b788 !default;
+$forest-dark-hover:    #74c69d !default;
+$text-dark:            #1f2933 !default;
+$text-muted-light:     #5a6570 !default;
+$bg-dark:              #161a18 !default;
+$surface-light:        #f4f7f5 !default;
+$surface-dark:         #1e2421 !default;
+$card-dark:            #1b211e !default;
 
 // Colors
 $red-color:           #FF3636 !default;
@@ -23,16 +34,14 @@ $pink-color:          #f92080 !default;
 $pink-color-light:    #ffdddd !default;
 $yellow-color:        #efcc00 !default;
 
-$grey-color:          #828282 !default;
-$grey-color-light:    lighten($grey-color, 40%);
-$grey-color-dark:     #222224;
-$grey-900:            #212529;
+$grey-color:          #6b7780 !default;
+$grey-color-light:    #d8e0dc !default;
+$grey-color-dark:     #1c211f !default;
+$grey-900:            #1b211e !default;
 
 $white-color: #ffffff !default;
 $black-color: #000000 !default;
 
-
 // Theme colors
-
-$code-bg-color-light:     rgba($purple-color, 0.05);
-$code-bg-color-dark:      #2c3237 !default;
+$code-bg-color-light: rgba($forest-primary, 0.06);
+$code-bg-color-dark:  #232b27 !default;
