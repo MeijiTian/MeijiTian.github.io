@@ -1,7 +1,7 @@
 ---
 ---
 <!-- _layouts/bib.html -->
-      <div class="row pub-row align-items-start">
+      <div class="row pub-row align-items-start" data-topics="{{ entry.topics | escape }}" data-search="{{ entry.title | escape }} {{ entry.author | escape }} {{ entry.abbr | escape }} {{ entry.year | escape }} {{ entry.journal | escape }} {{ entry.booktitle | escape }} {{ entry.topics | escape }}">
         <div class="col-sm-3 pub-preview-col" style="text-align:center">
         {%- if entry.abbr or entry.highlight -%}
         <div class="pub-badges">

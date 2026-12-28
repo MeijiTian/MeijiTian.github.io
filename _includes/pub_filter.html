@@ -1,0 +1,38 @@
+<div class="pub-filter-bar">
+  <div class="pub-search-row">
+    <div class="pub-search-wrap">
+      <i class="fas fa-search pub-search-icon" aria-hidden="true"></i>
+      <input
+        type="search"
+        class="pub-search-input"
+        placeholder="Search title, venue, author, or keyword (e.g., INR, MRI, CT, Motion, Diffusion)..."
+        aria-label="Search publications"
+      >
+      <button type="button" class="pub-search-clear" aria-label="Clear search" hidden>&times;</button>
+    </div>
+    <span class="pub-result-count"></span>
+  </div>
+  <div class="pub-filter-chips" role="group" aria-label="Filter publications by topic">
+    <button type="button" class="pub-chip active" data-topic="all">
+      <span class="chip-label">All</span><span class="chip-count"></span>
+    </button>
+    <button type="button" class="pub-chip" data-topic="INR">
+      <span class="chip-label">INR</span><span class="chip-count"></span>
+    </button>
+    <button type="button" class="pub-chip" data-topic="MRI Reconstruction">
+      <span class="chip-label">MRI Reconstruction</span><span class="chip-count"></span>
+    </button>
+    <button type="button" class="pub-chip" data-topic="Motion Correction">
+      <span class="chip-label">Motion Correction</span><span class="chip-count"></span>
+    </button>
+    <button type="button" class="pub-chip" data-topic="CT Reconstruction">
+      <span class="chip-label">CT Reconstruction</span><span class="chip-count"></span>
+    </button>
+    <button type="button" class="pub-chip" data-topic="Diffusion &amp; PnP">
+      <span class="chip-label">Diffusion &amp; PnP</span><span class="chip-count"></span>
+    </button>
+    <button type="button" class="pub-chip" data-topic="Image Restoration">
+      <span class="chip-label">Image Restoration</span><span class="chip-count"></span>
+    </button>
+  </div>
+</div>
